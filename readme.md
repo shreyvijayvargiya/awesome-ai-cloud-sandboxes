@@ -10,7 +10,7 @@ schema: ItemList + FAQPage
 
 # AI Agent Sandbox Directory: 130+ Cloud Sandboxes, Agent VMs and GPU Providers Ranked by Price
 
-![AI agent sandbox directory: paid, free, open-source and GPU providers](sandboxes-for-ai-agents-banner-light.png)
+![AI agent sandbox directory: paid, free, open-source and GPU providers](sandboxes-for-ai-agents-banner.png)
 
 This is an OpenRouter-style catalogue of **sandboxes for AI agents**: every provider that gives an agent its own isolated machine, in one table. Each of the 137 rows has the official link, isolation technology, price for a 2 vCPU / 4 GB box, monthly cost if it never sleeps, free tier, GPU support and whether it's open source.
 
