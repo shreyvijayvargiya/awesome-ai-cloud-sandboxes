@@ -1,13 +1,3 @@
----
-title: "AI Agent Sandbox Directory: 130+ Cloud Sandboxes, Agent VMs and GPU Providers Ranked by Price"
-description: "The biggest directory of sandboxes for AI agents: 137 providers in one table with isolation, price per hour, monthly cost, free tier, GPU and open-source status. E2B, Daytona, Modal, Vercel, Cloudflare, boat, Beam, Agent 37, Superserve, DigitalOcean and 120+ more."
-slug: ai-agent-sandbox-directory
-primary_keyword: AI agent sandbox
-secondary_keywords: [sandboxes for AI agents, AI agent sandbox providers, best sandbox for AI agents, E2B alternatives, cheapest AI agent sandbox, free AI agent sandbox, open source AI agent sandbox, GPU sandbox for AI agents, cloud computer for AI agents, microVM sandbox, Firecracker sandbox]
-banner: sandboxes-for-ai-agents-banner-light.png
-schema: ItemList + FAQPage
----
-
 # AI Agent Sandbox Directory: 130+ Cloud Sandboxes, Agent VMs and GPU Providers Ranked by Price
 
 ![AI agent sandbox directory: paid, free, open-source and GPU providers](awesome-ai-cloud-sandboxes-banner.png)
